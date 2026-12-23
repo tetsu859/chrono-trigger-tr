@@ -24,7 +24,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa ya da Japonya baskısı ve önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `6e3b77a387a9c45540ad20a9088117ed3c9df8a7`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `91043809b07d89c67701927c8c390c8f9744911a`
 
 **Dil:** Türkçe metin İngilizcenin yerine yazıldı. Konsolun ya da emülatörün dil ayarı Fransızca ise oyun Fransızca açılır; dil ayarını İngilizce yapın.
 

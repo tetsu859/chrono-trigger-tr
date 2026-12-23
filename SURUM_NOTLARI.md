@@ -7,7 +7,7 @@
 
 **Gereken ROM:** Chrono Trigger (USA) (En,Fr), SHA-1 `11f9e8204e484eab42181b210c9f214584be75bf`
 
-**Yamalı ROM:** SHA-1 `6e3b77a387a9c45540ad20a9088117ed3c9df8a7`
+**Yamalı ROM:** SHA-1 `91043809b07d89c67701927c8c390c8f9744911a`
 
 **Yama dosyası:** `patch/Chrono Trigger TR v0.9.1.xdelta`
 
