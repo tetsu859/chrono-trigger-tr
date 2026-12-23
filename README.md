@@ -2,11 +2,11 @@
 
 Nintendo DS oyunu **Chrono Trigger** (ABD) için ticari olmayan, tam Türkçe hayran çevirisi.
 
-**Sürüm:** v0.9 (test sürümü), 10.12.2026
+**Sürüm:** v0.9.1 (test sürümü), 23.12.2026
 
 Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
-> **v0.9 bir test sürümüdür.** Çeviri tamamdır, ama oyun içinde şimdilik yalnız başlangıç bölümü oynandı. Ayrıntılar [Test](#test) bölümünde.
+> **v0.9.1 bir test sürümüdür.** Çeviri tamamdır, ama oyun içinde şimdilik yalnız başlangıç bölümü oynandı. Ayrıntılar [Test](#test) bölümünde.
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa ya da Japonya baskısı ve önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `718e75938796eff05fa0a3e3dec9f5824912a575`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `6e3b77a387a9c45540ad20a9088117ed3c9df8a7`
 
 **Dil:** Türkçe metin İngilizcenin yerine yazıldı. Konsolun ya da emülatörün dil ayarı Fransızca ise oyun Fransızca açılır; dil ayarını İngilizce yapın.
 
@@ -49,13 +49,13 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "Chrono Trigger (USA) (En,Fr).nds" "Chrono Trigger TR v0.9.xdelta" "Chrono Trigger (TR).nds"
+xdelta3 -d -s "Chrono Trigger (USA) (En,Fr).nds" "Chrono Trigger TR v0.9.1.xdelta" "Chrono Trigger (TR).nds"
 ```
 
 ## Neler çevrildi
 
 - Bütün konuşmalar, menüler, savaş yazıları, eşya, teknik ve canavar adları, harita yer adları, Ekstralar bölümü
-- Yazılı grafikler: ekipman etiketleri, saha düğmeleri (EYLEM, IŞINLAN), başlık menüsü, dünya haritasındaki dönem tabelası (MS 1000, MÖ 65.000.000 ...), Johnny yarışı bayrakları, "Son" ekranı
+- Yazılı grafikler: ekipman etiketleri, saha düğmeleri (EYLEM, IŞINLAN), başlık menüsü, dünya haritasındaki dönem tabelası (MS 1000, MÖ 65.000.000 ...), Johnny yarışının bayrakları ve göstergeleri, "Son" ekranı
 - Anime ara sahnelerinin Türkçe altyazısı alt ekranda çıkar
 - Ad girme ekranına ğ, Ğ, ı, İ, ş, Ş eklendi: karakterlere Türkçe ad verebilirsiniz
 
@@ -76,14 +76,13 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 ## Bilinen eksikler
 
 - Anime videolarının içine gömülü İngilizce yazı üst ekranda kalır; Türkçesi alt ekrandadır.
-- Jenerik yazı tipinde Türkçe harf olmadığı için jenerikte ı ş ğ yerine i s g kullanıldı.
-- Johnny yarışındaki REST, W.P., LEFT göstergeleri ile START, SELECT, HP, MP İngilizce bırakıldı.
+- START, SELECT, HP ve MP bilerek İngilizce bırakıldı.
 
 ## Test
 
 melonDS ile başlangıçtan Gato savaşına kadar oynandı: açılış, ad girme, Crono'nun evi, Bin Yıl Fuarı, Melchior'un dükkânı, Marle ile tanışma, bütün menüler, savaş ekranı ve savaş sonu.
 
-Oyun içinde henüz görülmeyenler: sonraki bölümler, anime ara sahneleri (altyazı ayrı bir denemede çalıştı), robot yarışı, Arena, jenerik ve bitiş. Gerçek konsolda (flaş kart) denenmedi.
+Oyun içinde henüz görülmeyenler: sonraki bölümler, anime ara sahneleri (altyazı ayrı bir denemede çalıştı), Arena ve bitiş. Robot yarışı ve jenerik yalnız doğrudan açılarak görüldü, hikâyeden oynanarak gelinmedi. Gerçek konsolda (flaş kart) denenmedi.
 
 ## Kayıt dosyası
 
@@ -103,6 +102,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v0.9.1** (23.12.2026): jenerikte ı ş ğ, yarış göstergesi Türkçe
 - **v0.9** (10.12.2026): ilk sürüm (test)
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.
@@ -121,4 +121,5 @@ Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama: **[https://tetsu
 | Professor Layton and the Curious Village | v1.0 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
 | Tomodachi Collection | v1.0 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
 | Hotel Dusk: Room 215 | v1.0 | [hotel-dusk-tr](https://github.com/tetsu859/hotel-dusk-tr) |
-| Chrono Trigger | v0.9 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
+| Chrono Trigger | v0.9.1 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
+| Phoenix Wright: Ace Attorney | v0.4 (test sürümü) | [ace-attorney-tr](https://github.com/tetsu859/ace-attorney-tr) |
