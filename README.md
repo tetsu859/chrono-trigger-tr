@@ -2,11 +2,11 @@
 
 Nintendo DS oyunu **Chrono Trigger** (ABD) için ticari olmayan, tam Türkçe hayran çevirisi.
 
-**Sürüm:** v0.9.1 (test sürümü), 23.12.2026
+**Sürüm:** v1.0, 28.12.2026
 
 Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
-> **v0.9.1 bir test sürümüdür.** Çeviri tamamdır, ama oyun içinde şimdilik yalnız başlangıç bölümü oynandı. Ayrıntılar [Test](#test) bölümünde.
+Metnin tamamı çevrildi ve bütün konuşmalar oyunun kendi kutusunda açılıp taşan ya da kesilen satır var mı diye bakıldı. Hikâyenin ana durakları sahnelere doğrudan atlanarak görüldü; oyun baştan sona elle oynanmadı. Ayrıntı: [Test](#test) ve [Bilinen eksikler](#bilinen-eksikler).
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa ya da Japonya baskısı ve önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `91043809b07d89c67701927c8c390c8f9744911a`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `5cc63d4e3d270e634d620893bf6f3e7996f3c640`
 
 **Dil:** Türkçe metin İngilizcenin yerine yazıldı. Konsolun ya da emülatörün dil ayarı Fransızca ise oyun Fransızca açılır; dil ayarını İngilizce yapın.
 
@@ -49,25 +49,33 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "Chrono Trigger (USA) (En,Fr).nds" "Chrono Trigger TR v0.9.1.xdelta" "Chrono Trigger (TR).nds"
+xdelta3 -d -s "Chrono Trigger (USA) (En,Fr).nds" "Chrono Trigger TR v1.0.xdelta" "Chrono Trigger (TR).nds"
 ```
+
+### v0.9.1'den güncelleme
+v0.9.1'i kurduysanız küçük güncelleme yaması `Chrono Trigger TR v0.9.1 - v1.0 (güncelleme).xdelta` dosyasını o ROM'a uygulayabilirsiniz (v0.9.1 ROM'unun SHA-1 değeri: `91043809b07d89c67701927c8c390c8f9744911a`). Çıkan dosya temiz ROM'a tam yama uygulamakla aynıdır. Tarayıcıda yalnız temiz ROM'a tam yama uygulanır.
+
+v0.9 kullanıyorsanız ya da emin değilseniz temiz ROM'a tam yamayı uygulayın.
 
 ## Neler çevrildi
 
-- Bütün konuşmalar, menüler, savaş yazıları, eşya, teknik ve canavar adları, harita yer adları, Ekstralar bölümü
+- Bütün konuşmalar, menüler, savaş yazıları, eşya ve teknik adları, harita yer adları, Ekstralar bölümü
 - Yazılı grafikler: ekipman etiketleri, saha düğmeleri (EYLEM, IŞINLAN), başlık menüsü, dünya haritasındaki dönem tabelası (MS 1000, MÖ 65.000.000 ...), Johnny yarışının bayrakları ve göstergeleri, "Son" ekranı
-- Anime ara sahnelerinin Türkçe altyazısı alt ekranda çıkar
+- Jenerikteki görev unvanları ve yenilince çıkan yazı
+- Anime ara sahnelerindeki yazılar, videonun içinde
 - Ad girme ekranına ğ, Ğ, ı, İ, ş, Ş eklendi: karakterlere Türkçe ad verebilirsiniz
+
+Bilerek İngilizce bırakılanlar: canavar adları (Reptite, Nu...), START, SELECT, HP ve MP.
 
 ## Nerede çalışır
 
 | Ortam | Durum |
 |---|---|
-| melonDS | denendi, başlangıç bölümü |
+| melonDS | denendi, sahnelere atlanarak |
 | DeSmuME | denenmedi |
 | Flaş kart | denenmedi |
 | DSi | denenmedi |
-| 3DS | çalıştığı bildirildi (oyuncu bildirimi, 16.12.2026) |
+| 3DS | v0.9'un çalıştığı bildirildi (oyuncu bildirimi, 16.12.2026) |
 
 3DS satırı bir oyuncunun bildirimidir; biz 3DS'te denemedik.
 
@@ -75,16 +83,28 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 ## Bilinen eksikler
 
-- Anime videolarının içine gömülü İngilizce yazı üst ekranda kalır; Türkçesi alt ekrandadır.
-- START, SELECT, HP ve MP bilerek İngilizce bırakıldı.
+- Oyun baştan sona elle oynanmadı; sahnelere doğrudan atlanarak bakıldı.
+- "Yeniden Buluşma", "Guardia'nın Varisi" ve "Rüyanın Sonsözü" sonları ile ilk sonun kapanışı kendi sahnesinde görülmedi. Metinleri konuşma kutusunda açılıp bakıldı.
+- Epoch'la uçuş görülmedi.
+- Biz gerçek konsolda denemedik.
+- İki konsol isteyen kablosuz Arena karşılaşması denenmedi, yalnız menüleri açıldı.
+- Videolarda kapanıştaki "fin", oyunun adı ve açılıştaki tarih sayacı (B.C. / A.D.) özgün hâliyle durur.
 
 ## Test
 
-melonDS ile başlangıçtan Gato savaşına kadar oynandı: açılış, ad girme, Crono'nun evi, Bin Yıl Fuarı, Melchior'un dükkânı, Marle ile tanışma, bütün menüler, savaş ekranı ve savaş sonu.
+melonDS ile, sahnelere doğrudan atlanarak:
 
-Oyun içinde henüz görülmeyenler: sonraki bölümler, anime ara sahneleri (altyazı ayrı bir denemede çalıştı), Arena ve bitiş. Robot yarışı ve jenerik yalnız doğrudan açılarak görüldü, hikâyeden oynanarak gelinmedi. Gerçek konsolda (flaş kart) denenmedi.
+- Bütün konuşmalar (5.377 ileti) oyunun kendi kutusunda açıldı, satırların sığdığı ölçüldü.
+- Her çağın ana durakları, yan görevler, Kayıp Mabet ve Boyut Girdabı: 258 durak.
+- On üç sonun dokuzu jeneriğe kadar.
+- Ana menü, envanter, dükkân, ad girme, kayıt, savaş, canavar ve eşya ansiklopedileri, Ekstralar, Arena menüleri ve robot yarışının iki modu.
+- Yazılı iki anime videosu baştan sona.
+
+Başlangıçtan Gato savaşına kadar olan bölüm v0.9 ile elle oynandı.
 
 ## Kayıt dosyası
+
+Eski Türkçe sürümde aldığınız oyun kaydı (`.sav`) v1.0'da da açılır.
 
 İngilizce sürümde başladığınız oyuna devam edebilirsiniz. `.sav` dosyasının adını yamalı ROM'un adıyla aynı yapın (ör. `Chrono Trigger (TR).sav`). Emülatör kayıt anları (save state) sürümler arasında taşınmaz; oyunun kendi kaydını kullanın.
 
@@ -92,7 +112,7 @@ Bu, melonDS'te iki yönde denendi: İngilizce ROM'un oyun içinde aldığı kay�
 
 Kayıt anları (melonDS'te .ml1-.ml8) ne İngilizce ve Türkçe ROM arasında ne de iki Türkçe sürüm arasında taşınır: yüklenince kara ekran ya da donma olur. Yamadan ya da güncellemeden önce oyunun içinden kaydedin (dünya haritasında menü > Kaydet).
 
-**Güncelleme:** Yeni sürümün tam yaması yine **temiz (orijinal) ROM'a** uygulanır, eski Türkçe ROM'a değil. Adında "güncelleme" olan küçük bir yama çıkarsa o yalnız bir önceki Türkçe sürüme uygulanır. Yamalayıcı hata verdiyse çıkan dosyayı silin, kullanmayın: hata verse bile yarım, bozuk bir dosya bırakabilir. Doğru sonucun SHA-1 değeri [Uyumlu sürüm](#uyumlu-sürüm) bölümünde ve `OKUBENI.txt` dosyasında yazar. Güncellemeden önce oyunun içinden kaydedin; yeni ROM'a eskisinin adını verin ya da `.sav` dosyasının adını yeni ROM'un adına çevirin.
+**Güncelleme:** Yeni sürümün tam yaması yine **temiz (orijinal) ROM'a** uygulanır, eski Türkçe ROM'a değil. Adında "güncelleme" olan küçük yama yalnız bir önceki Türkçe sürüme uygulanır. Yamalayıcı hata verdiyse çıkan dosyayı silin, kullanmayın: hata verse bile yarım, bozuk bir dosya bırakabilir. Doğru sonucun SHA-1 değeri [Uyumlu sürüm](#uyumlu-sürüm) bölümünde ve `OKUBENI.txt` dosyasında yazar. Güncellemeden önce oyunun içinden kaydedin; yeni ROM'a eskisinin adını verin ya da `.sav` dosyasının adını yeni ROM'un adına çevirin.
 
 ## Hata bildirimi
 
@@ -102,6 +122,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v1.0** (28.12.2026): anime videolarındaki yazılar, jenerik unvanları ve yenilgi yazısı Türkçe; kesilen iki satır düzeltildi
 - **v0.9.1** (23.12.2026): jenerikte ı ş ğ, yarış göstergesi Türkçe
 - **v0.9** (10.12.2026): ilk sürüm (test)
 
@@ -121,5 +142,5 @@ Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama: **[https://tetsu
 | Professor Layton and the Curious Village | v1.1 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
 | Tomodachi Collection | v1.1 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
 | Hotel Dusk: Room 215 | v1.0 | [hotel-dusk-tr](https://github.com/tetsu859/hotel-dusk-tr) |
-| Chrono Trigger | v0.9.1 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
+| Chrono Trigger | v1.0 | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
 | Phoenix Wright: Ace Attorney | v0.4 (test sürümü) | [ace-attorney-tr](https://github.com/tetsu859/ace-attorney-tr) |
